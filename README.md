@@ -30,3 +30,7 @@ Then, in a second terminal:
 ```bash
 npm run android
 ```
+
+## License
+
+Released under the [MIT License](LICENSE). The license covers the code. The photos and icons belong to their respective owners.
